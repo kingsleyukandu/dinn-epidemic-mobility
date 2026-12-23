@@ -1,0 +1,463 @@
+{
+  "rounds": {
+    "validation": [
+      "2025-02-01",
+      "2025-02-08",
+      "2025-02-15",
+      "2025-02-22",
+      "2025-03-01",
+      "2025-03-08",
+      "2025-03-15",
+      "2025-03-22",
+      "2025-03-29",
+      "2025-04-05",
+      "2025-04-12",
+      "2025-04-19",
+      "2025-04-26",
+      "2025-05-03",
+      "2025-05-10",
+      "2025-05-17",
+      "2025-05-24",
+      "2025-05-31"
+    ],
+    "holdout": [
+      "2025-11-22",
+      "2025-11-29",
+      "2025-12-06",
+      "2025-12-13",
+      "2025-12-20",
+      "2025-12-27",
+      "2026-01-03",
+      "2026-01-10",
+      "2026-01-17",
+      "2026-01-24",
+      "2026-01-31",
+      "2026-02-07",
+      "2026-02-14",
+      "2026-02-21",
+      "2026-02-28",
+      "2026-03-07",
+      "2026-03-14",
+      "2026-03-21",
+      "2026-03-28",
+      "2026-04-04",
+      "2026-04-11",
+      "2026-04-18",
+      "2026-04-25",
+      "2026-05-02",
+      "2026-05-09",
+      "2026-05-16",
+      "2026-05-23"
+    ]
+  },
+  "candidates": [
+    {
+      "reference_date": "2025-01-11",
+      "cutoff": "2025-01-08T23:00:00-05:00",
+      "candidate_commit": "48862d1d6b3baba74cd3292160e1fafd993d9cf9",
+      "pr_number": 1470,
+      "commit_timestamp": "2025-01-08T21:16:28-05:00",
+      "age_hours": 1.7255555555555555
+    },
+    {
+      "reference_date": "2025-01-18",
+      "cutoff": "2025-01-15T23:00:00-05:00",
+      "candidate_commit": "8135507e0670cc1718a2c886517d2d2ec3831982",
+      "pr_number": 1511,
+      "commit_timestamp": "2025-01-15T18:43:17-05:00",
+      "age_hours": 4.278611111111111
+    },
+    {
+      "reference_date": "2025-01-25",
+      "cutoff": "2025-01-22T23:00:00-05:00",
+      "candidate_commit": "4b5137e50e1e0bd088b37ec0e3f15a9f13f016cc",
+      "pr_number": 1530,
+      "commit_timestamp": "2025-01-22T14:41:25-05:00",
+      "age_hours": 8.309722222222222
+    },
+    {
+      "reference_date": "2025-02-01",
+      "cutoff": "2025-01-29T23:00:00-05:00",
+      "candidate_commit": "5fe1d98ef5e3bc7ff93d07f88169ef44b90d38d8",
+      "pr_number": 1554,
+      "commit_timestamp": "2025-01-29T16:14:28-05:00",
+      "age_hours": 6.7588888888888885
+    },
+    {
+      "reference_date": "2025-02-08",
+      "cutoff": "2025-02-05T23:00:00-05:00",
+      "candidate_commit": "bc1b5425b67ce79f2faed1d7c8388d204de714ad",
+      "pr_number": 1599,
+      "commit_timestamp": "2025-02-05T20:56:14-05:00",
+      "age_hours": 2.062777777777778
+    },
+    {
+      "reference_date": "2025-02-15",
+      "cutoff": "2025-02-12T23:00:00-05:00",
+      "candidate_commit": "999ab30b58e413f3b1e910f7942cdd2d72be6c66",
+      "pr_number": 1658,
+      "commit_timestamp": "2025-02-12T21:58:38-05:00",
+      "age_hours": 1.0227777777777778
+    },
+    {
+      "reference_date": "2025-02-22",
+      "cutoff": "2025-02-19T23:00:00-05:00",
+      "candidate_commit": "4e8607089a9cfdf458e0a7036d726030e314eb73",
+      "pr_number": 1692,
+      "commit_timestamp": "2025-02-19T19:38:21-05:00",
+      "age_hours": 3.3608333333333333
+    },
+    {
+      "reference_date": "2025-03-01",
+      "cutoff": "2025-02-26T23:00:00-05:00",
+      "candidate_commit": "7708e9c230842919d99fcbd6b5a4f879e55506de",
+      "pr_number": 1718,
+      "commit_timestamp": "2025-02-26T19:04:07-05:00",
+      "age_hours": 3.931388888888889
+    },
+    {
+      "reference_date": "2025-03-08",
+      "cutoff": "2025-03-05T23:00:00-05:00",
+      "candidate_commit": "1ccd4fb3c1dc1441346bd6e8b2d6b4bdfa9063cf",
+      "pr_number": 1758,
+      "commit_timestamp": "2025-03-05T15:29:39-05:00",
+      "age_hours": 7.505833333333333
+    },
+    {
+      "reference_date": "2025-03-15",
+      "cutoff": "2025-03-12T23:00:00-04:00",
+      "candidate_commit": "3d1f23115c1d542caf2470baf43abc40dc2c57be",
+      "pr_number": 1813,
+      "commit_timestamp": "2025-03-12T21:30:42-04:00",
+      "age_hours": 1.4883333333333333
+    },
+    {
+      "reference_date": "2025-03-22",
+      "cutoff": "2025-03-19T23:00:00-04:00",
+      "candidate_commit": "904ceac77b14bf814cc2cbc8910789f2a97fb34f",
+      "pr_number": 1844,
+      "commit_timestamp": "2025-03-19T16:27:16-04:00",
+      "age_hours": 6.545555555555556
+    },
+    {
+      "reference_date": "2025-03-29",
+      "cutoff": "2025-03-26T23:00:00-04:00",
+      "candidate_commit": "ee564d084781266d159c07075457d5c9b966572e",
+      "pr_number": 1901,
+      "commit_timestamp": "2025-03-26T21:40:51-04:00",
+      "age_hours": 1.3191666666666666
+    },
+    {
+      "reference_date": "2025-04-05",
+      "cutoff": "2025-04-02T23:00:00-04:00",
+      "candidate_commit": "5f5a504205633515836d4329058a0ddd0b0668cd",
+      "pr_number": 1959,
+      "commit_timestamp": "2025-04-02T22:44:32-04:00",
+      "age_hours": 0.2577777777777778
+    },
+    {
+      "reference_date": "2025-04-12",
+      "cutoff": "2025-04-09T23:00:00-04:00",
+      "candidate_commit": "151256001bb2af6889afdc4513c34d2afe0f6ffb",
+      "pr_number": 1994,
+      "commit_timestamp": "2025-04-09T21:53:13-04:00",
+      "age_hours": 1.1130555555555555
+    },
+    {
+      "reference_date": "2025-04-19",
+      "cutoff": "2025-04-16T23:00:00-04:00",
+      "candidate_commit": "07bf61015f4e6474bbe11e4c5b1b224cc27b9153",
+      "pr_number": 2033,
+      "commit_timestamp": "2025-04-16T21:35:39-04:00",
+      "age_hours": 1.4058333333333333
+    },
+    {
+      "reference_date": "2025-04-26",
+      "cutoff": "2025-04-23T23:00:00-04:00",
+      "candidate_commit": "a3d2335b9f2622b0da54f75b86109c91bd4bef62",
+      "pr_number": 2077,
+      "commit_timestamp": "2025-04-23T22:30:57-04:00",
+      "age_hours": 0.4841666666666667
+    },
+    {
+      "reference_date": "2025-05-03",
+      "cutoff": "2025-04-30T23:00:00-04:00",
+      "candidate_commit": "b51d4709b2b24ba8e57c69378408328a53b202b9",
+      "pr_number": 2101,
+      "commit_timestamp": "2025-04-30T16:09:42-04:00",
+      "age_hours": 6.838333333333333
+    },
+    {
+      "reference_date": "2025-05-10",
+      "cutoff": "2025-05-07T23:00:00-04:00",
+      "candidate_commit": "3e58a4dd40496e56bbc5740ae69df4562f743cde",
+      "pr_number": 2132,
+      "commit_timestamp": "2025-05-07T20:56:25-04:00",
+      "age_hours": 2.0597222222222222
+    },
+    {
+      "reference_date": "2025-05-17",
+      "cutoff": "2025-05-14T23:00:00-04:00",
+      "candidate_commit": "2008f1dc8522f71f0c51fe4c9838c376fd36cf1e",
+      "pr_number": 2183,
+      "commit_timestamp": "2025-05-14T21:06:05-04:00",
+      "age_hours": 1.898611111111111
+    },
+    {
+      "reference_date": "2025-05-24",
+      "cutoff": "2025-05-21T23:00:00-04:00",
+      "candidate_commit": "6f2555a6b3fee67947a0e5b287be9d88316e6f77",
+      "pr_number": 2223,
+      "commit_timestamp": "2025-05-21T21:11:34-04:00",
+      "age_hours": 1.8072222222222223
+    },
+    {
+      "reference_date": "2025-05-31",
+      "cutoff": "2025-05-28T23:00:00-04:00",
+      "candidate_commit": "4e0fa1197a58a480917188865c30707d290053c9",
+      "pr_number": 2259,
+      "commit_timestamp": "2025-05-28T21:50:16-04:00",
+      "age_hours": 1.1622222222222223
+    },
+    {
+      "reference_date": "2025-11-01",
+      "cutoff": "2025-10-29T23:00:00-04:00",
+      "candidate_commit": "445bdfaf2308205ed844c1219b2fc15abfe5a532",
+      "pr_number": 2289,
+      "commit_timestamp": "2025-10-17T15:53:31-04:00",
+      "age_hours": 295.10805555555555
+    },
+    {
+      "reference_date": "2025-11-08",
+      "cutoff": "2025-11-05T23:00:00-05:00",
+      "candidate_commit": "68ee9f802e2d3e3530c877a831c3da4b52359ef1",
+      "pr_number": 2290,
+      "commit_timestamp": "2025-10-31T14:17:23-04:00",
+      "age_hours": 129.71027777777778
+    },
+    {
+      "reference_date": "2025-11-15",
+      "cutoff": "2025-11-12T23:00:00-05:00",
+      "candidate_commit": "ac8354019fc8674b4d2b1b1daf2341ed0b4bac3a",
+      "pr_number": 2291,
+      "commit_timestamp": "2025-11-06T13:44:40-05:00",
+      "age_hours": 153.25555555555556
+    },
+    {
+      "reference_date": "2025-11-22",
+      "cutoff": "2025-11-19T23:00:00-05:00",
+      "candidate_commit": "fad641d2a0987ff4f037bbbf324e9d66695b8220",
+      "pr_number": 2338,
+      "commit_timestamp": "2025-11-19T22:14:40-05:00",
+      "age_hours": 0.7555555555555555
+    },
+    {
+      "reference_date": "2025-11-29",
+      "cutoff": "2025-11-26T23:00:00-05:00",
+      "candidate_commit": "c77625aa8b102d8ed74311f65719070e86db32de",
+      "pr_number": 2390,
+      "commit_timestamp": "2025-11-26T20:51:55-05:00",
+      "age_hours": 2.1347222222222224
+    },
+    {
+      "reference_date": "2025-12-06",
+      "cutoff": "2025-12-03T23:00:00-05:00",
+      "candidate_commit": "230f9aedc32004c529da9bb51037f97f03e7f84a",
+      "pr_number": 2428,
+      "commit_timestamp": "2025-12-03T20:22:06-05:00",
+      "age_hours": 2.631666666666667
+    },
+    {
+      "reference_date": "2025-12-13",
+      "cutoff": "2025-12-10T23:00:00-05:00",
+      "candidate_commit": "470247157e3726792b7350dbd49dcabeb28f4334",
+      "pr_number": 2474,
+      "commit_timestamp": "2025-12-10T21:05:13-05:00",
+      "age_hours": 1.9130555555555555
+    },
+    {
+      "reference_date": "2025-12-20",
+      "cutoff": "2025-12-17T23:00:00-05:00",
+      "candidate_commit": "1ec7ad62e0fc78fe212f51e15934dabdd641d30c",
+      "pr_number": 2526,
+      "commit_timestamp": "2025-12-17T20:44:00-05:00",
+      "age_hours": 2.2666666666666666
+    },
+    {
+      "reference_date": "2025-12-27",
+      "cutoff": "2025-12-24T23:00:00-05:00",
+      "candidate_commit": "1f753101e20794da36fcc1cf3a600e9db4ad3bad",
+      "pr_number": 2543,
+      "commit_timestamp": "2025-12-19T16:06:13-05:00",
+      "age_hours": 126.8963888888889
+    },
+    {
+      "reference_date": "2026-01-03",
+      "cutoff": "2025-12-31T23:00:00-05:00",
+      "candidate_commit": "679af787335646f94130bbe522a4e2df99d4103b",
+      "pr_number": 2600,
+      "commit_timestamp": "2025-12-31T19:35:27-05:00",
+      "age_hours": 3.4091666666666667
+    },
+    {
+      "reference_date": "2026-01-10",
+      "cutoff": "2026-01-07T23:00:00-05:00",
+      "candidate_commit": "f62e7cd16df1511f9751ae9459bfdcc67c93a1b0",
+      "pr_number": 2673,
+      "commit_timestamp": "2026-01-07T22:11:50-05:00",
+      "age_hours": 0.8027777777777778
+    },
+    {
+      "reference_date": "2026-01-17",
+      "cutoff": "2026-01-14T23:00:00-05:00",
+      "candidate_commit": "d3202eb240c0b45e431726a686273a06121fa5b1",
+      "pr_number": 2716,
+      "commit_timestamp": "2026-01-14T21:33:44-05:00",
+      "age_hours": 1.4377777777777778
+    },
+    {
+      "reference_date": "2026-01-24",
+      "cutoff": "2026-01-21T23:00:00-05:00",
+      "candidate_commit": "8a301296197078ab3b01f089685077ffb22cb6a5",
+      "pr_number": 2763,
+      "commit_timestamp": "2026-01-21T21:00:15-05:00",
+      "age_hours": 1.9958333333333333
+    },
+    {
+      "reference_date": "2026-01-31",
+      "cutoff": "2026-01-28T23:00:00-05:00",
+      "candidate_commit": "3daa8fecbe9cd58a7cb00b0cc4ffa40e5c3750c4",
+      "pr_number": 2808,
+      "commit_timestamp": "2026-01-28T20:32:00-05:00",
+      "age_hours": 2.466666666666667
+    },
+    {
+      "reference_date": "2026-02-07",
+      "cutoff": "2026-02-04T23:00:00-05:00",
+      "candidate_commit": "71cef3df8984a75d2447cf62479cd266cb1b804e",
+      "pr_number": 2851,
+      "commit_timestamp": "2026-02-04T21:17:42-05:00",
+      "age_hours": 1.705
+    },
+    {
+      "reference_date": "2026-02-14",
+      "cutoff": "2026-02-11T23:00:00-05:00",
+      "candidate_commit": "cbef0e2b1aeb81ee64fc6812711fea1e30f00fbf",
+      "pr_number": 2901,
+      "commit_timestamp": "2026-02-11T21:47:00-05:00",
+      "age_hours": 1.2166666666666666
+    },
+    {
+      "reference_date": "2026-02-21",
+      "cutoff": "2026-02-18T23:00:00-05:00",
+      "candidate_commit": "f42d1a099136c1b1828130bf93b1ad4b77d8d3c6",
+      "pr_number": 2949,
+      "commit_timestamp": "2026-02-18T20:47:13-05:00",
+      "age_hours": 2.2130555555555556
+    },
+    {
+      "reference_date": "2026-02-28",
+      "cutoff": "2026-02-25T23:00:00-05:00",
+      "candidate_commit": "8ba40afe553cbfe920affc7cda6f1891c68b81e6",
+      "pr_number": 2996,
+      "commit_timestamp": "2026-02-25T20:43:44-05:00",
+      "age_hours": 2.2711111111111113
+    },
+    {
+      "reference_date": "2026-03-07",
+      "cutoff": "2026-03-04T23:00:00-05:00",
+      "candidate_commit": "c885b2ffca113c443c2c668757ed3512d704d69f",
+      "pr_number": 3053,
+      "commit_timestamp": "2026-03-04T21:01:17-05:00",
+      "age_hours": 1.978611111111111
+    },
+    {
+      "reference_date": "2026-03-14",
+      "cutoff": "2026-03-11T23:00:00-04:00",
+      "candidate_commit": "e2859e2353d06ebe25ad2a7f59a87baa842e2b25",
+      "pr_number": 3100,
+      "commit_timestamp": "2026-03-11T22:04:44-04:00",
+      "age_hours": 0.9211111111111111
+    },
+    {
+      "reference_date": "2026-03-21",
+      "cutoff": "2026-03-18T23:00:00-04:00",
+      "candidate_commit": "3f7dd9e1619dcf1f2409381a15eea9ebb8fcf395",
+      "pr_number": 3161,
+      "commit_timestamp": "2026-03-18T20:53:34-04:00",
+      "age_hours": 2.107222222222222
+    },
+    {
+      "reference_date": "2026-03-28",
+      "cutoff": "2026-03-25T23:00:00-04:00",
+      "candidate_commit": "a9405adb05ae64339bea6c2dc5b39816beafdc1c",
+      "pr_number": 3200,
+      "commit_timestamp": "2026-03-25T17:20:46-04:00",
+      "age_hours": 5.653888888888889
+    },
+    {
+      "reference_date": "2026-04-04",
+      "cutoff": "2026-04-01T23:00:00-04:00",
+      "candidate_commit": "2461e1d6c92a40e8377bcfc26c44cd17627c516d",
+      "pr_number": 3271,
+      "commit_timestamp": "2026-04-01T20:52:59-04:00",
+      "age_hours": 2.1169444444444445
+    },
+    {
+      "reference_date": "2026-04-11",
+      "cutoff": "2026-04-08T23:00:00-04:00",
+      "candidate_commit": "c9d2131d328f7681ac09284b1789263434745c62",
+      "pr_number": 3321,
+      "commit_timestamp": "2026-04-08T21:08:23-04:00",
+      "age_hours": 1.8602777777777777
+    },
+    {
+      "reference_date": "2026-04-18",
+      "cutoff": "2026-04-15T23:00:00-04:00",
+      "candidate_commit": "6d84b70719ae6b78e44797c33faafc82dfb06a3d",
+      "pr_number": 3379,
+      "commit_timestamp": "2026-04-15T22:37:13-04:00",
+      "age_hours": 0.37972222222222224
+    },
+    {
+      "reference_date": "2026-04-25",
+      "cutoff": "2026-04-22T23:00:00-04:00",
+      "candidate_commit": "64487315d7c1fa41b612475606358942d8ffb002",
+      "pr_number": 3430,
+      "commit_timestamp": "2026-04-22T22:59:25-04:00",
+      "age_hours": 0.009722222222222222
+    },
+    {
+      "reference_date": "2026-05-02",
+      "cutoff": "2026-04-29T23:00:00-04:00",
+      "candidate_commit": "032fca5518bd1aa20941d91c3a97ff0c876eaf30",
+      "pr_number": 3464,
+      "commit_timestamp": "2026-04-29T22:05:13-04:00",
+      "age_hours": 0.9130555555555555
+    },
+    {
+      "reference_date": "2026-05-09",
+      "cutoff": "2026-05-06T23:00:00-04:00",
+      "candidate_commit": "1a9f24606150d20e30ff93fbc650f7e7fb111ab1",
+      "pr_number": 3521,
+      "commit_timestamp": "2026-05-06T21:50:24-04:00",
+      "age_hours": 1.16
+    },
+    {
+      "reference_date": "2026-05-16",
+      "cutoff": "2026-05-13T23:00:00-04:00",
+      "candidate_commit": "a4ef00ab437e30347981bc86eefc5c66049c6f19",
+      "pr_number": 3575,
+      "commit_timestamp": "2026-05-13T22:51:51-04:00",
+      "age_hours": 0.13583333333333333
+    },
+    {
+      "reference_date": "2026-05-23",
+      "cutoff": "2026-05-20T23:00:00-04:00",
+      "candidate_commit": "6ecd92f1d76862ffb534b77cd86f0879aea1f859",
+      "pr_number": 3617,
+      "commit_timestamp": "2026-05-20T21:40:29-04:00",
+      "age_hours": 1.3252777777777778
+    }
+  ]
+}

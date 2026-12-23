@@ -1,0 +1,58 @@
+[
+  {
+    "sigma": 0.5,
+    "model": "weak",
+    "accepted": true,
+    "max_forecast_distance": 29.19694540408875,
+    "drift_norm": 0.2038538953583335
+  },
+  {
+    "sigma": 0.5,
+    "model": "neural",
+    "accepted": true,
+    "max_forecast_distance": 21.797249237985625,
+    "drift_norm": 0.19926001779932734
+  },
+  {
+    "sigma": 0.2,
+    "model": "weak",
+    "accepted": true,
+    "max_forecast_distance": 16.08803269467694,
+    "drift_norm": 0.10449272763964912
+  },
+  {
+    "sigma": 0.2,
+    "model": "neural",
+    "accepted": true,
+    "max_forecast_distance": 14.745613383015154,
+    "drift_norm": 0.10792307280544988
+  },
+  {
+    "sigma": 0.05,
+    "model": "weak",
+    "accepted": true,
+    "max_forecast_distance": 7.341485958422879,
+    "drift_norm": 0.017844320932429894
+  },
+  {
+    "sigma": 0.05,
+    "model": "neural",
+    "accepted": true,
+    "max_forecast_distance": 7.319630849284636,
+    "drift_norm": 0.019037989697602828
+  },
+  {
+    "sigma": 0.01,
+    "model": "weak",
+    "accepted": true,
+    "max_forecast_distance": 0.785041323800101,
+    "drift_norm": 0.0011101402085885287
+  },
+  {
+    "sigma": 0.01,
+    "model": "neural",
+    "accepted": true,
+    "max_forecast_distance": 0.7645131014028266,
+    "drift_norm": 0.0012375168761156643
+  }
+]

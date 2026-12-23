@@ -1,0 +1,869 @@
+{
+  "season": "validation",
+  "references": [
+    "2025-02-01",
+    "2025-02-08",
+    "2025-02-15",
+    "2025-02-22",
+    "2025-03-01",
+    "2025-03-08",
+    "2025-03-15",
+    "2025-03-22",
+    "2025-03-29",
+    "2025-04-05",
+    "2025-04-12",
+    "2025-04-19",
+    "2025-04-26",
+    "2025-05-03",
+    "2025-05-10",
+    "2025-05-17",
+    "2025-05-24",
+    "2025-05-31"
+  ],
+  "states": [
+    "32"
+  ],
+  "sources": [
+    {
+      "reference_date": "2025-01-11",
+      "cutoff": "2025-01-08T23:00:00-05:00",
+      "candidate_commit": "48862d1d6b3baba74cd3292160e1fafd993d9cf9",
+      "pr_number": 1470,
+      "commit_timestamp": "2025-01-08T21:16:28-05:00",
+      "age_hours": 1.7255555555555555,
+      "pr_url": "https://github.com/cdcepi/FluSight-forecast-hub/pull/1470",
+      "merged_at": "2025-01-09T02:16:28Z",
+      "sha256": "74b88f42708ef7afd4726e60bc282cdc6a56e5f63e19d0cd92c0c92c3c19f79a",
+      "source_url": "https://raw.githubusercontent.com/cdcepi/FluSight-forecast-hub/48862d1d6b3baba74cd3292160e1fafd993d9cf9/target-data/target-hospital-admissions.csv"
+    },
+    {
+      "reference_date": "2025-01-18",
+      "cutoff": "2025-01-15T23:00:00-05:00",
+      "candidate_commit": "8135507e0670cc1718a2c886517d2d2ec3831982",
+      "pr_number": 1511,
+      "commit_timestamp": "2025-01-15T18:43:17-05:00",
+      "age_hours": 4.278611111111111,
+      "pr_url": "https://github.com/cdcepi/FluSight-forecast-hub/pull/1511",
+      "merged_at": "2025-01-15T23:43:18Z",
+      "sha256": "a7521375006c4d08a451661b518913db5409ced3ec8a81bf13d95ddaf36e3b73",
+      "source_url": "https://raw.githubusercontent.com/cdcepi/FluSight-forecast-hub/8135507e0670cc1718a2c886517d2d2ec3831982/target-data/target-hospital-admissions.csv"
+    },
+    {
+      "reference_date": "2025-01-25",
+      "cutoff": "2025-01-22T23:00:00-05:00",
+      "candidate_commit": "4b5137e50e1e0bd088b37ec0e3f15a9f13f016cc",
+      "pr_number": 1530,
+      "commit_timestamp": "2025-01-22T14:41:25-05:00",
+      "age_hours": 8.309722222222222,
+      "pr_url": "https://github.com/cdcepi/FluSight-forecast-hub/pull/1530",
+      "merged_at": "2025-01-22T19:41:25Z",
+      "sha256": "a7521375006c4d08a451661b518913db5409ced3ec8a81bf13d95ddaf36e3b73",
+      "source_url": "https://raw.githubusercontent.com/cdcepi/FluSight-forecast-hub/4b5137e50e1e0bd088b37ec0e3f15a9f13f016cc/target-data/target-hospital-admissions.csv"
+    },
+    {
+      "reference_date": "2025-02-01",
+      "cutoff": "2025-01-29T23:00:00-05:00",
+      "candidate_commit": "5fe1d98ef5e3bc7ff93d07f88169ef44b90d38d8",
+      "pr_number": 1554,
+      "commit_timestamp": "2025-01-29T16:14:28-05:00",
+      "age_hours": 6.7588888888888885,
+      "pr_url": "https://github.com/cdcepi/FluSight-forecast-hub/pull/1554",
+      "merged_at": "2025-01-29T21:14:28Z",
+      "sha256": "e07e65ab9be1d94be567cce4e0f4391c214cc6f471cda3f5959001a0c8b24a14",
+      "source_url": "https://raw.githubusercontent.com/cdcepi/FluSight-forecast-hub/5fe1d98ef5e3bc7ff93d07f88169ef44b90d38d8/target-data/target-hospital-admissions.csv"
+    },
+    {
+      "reference_date": "2025-02-08",
+      "cutoff": "2025-02-05T23:00:00-05:00",
+      "candidate_commit": "bc1b5425b67ce79f2faed1d7c8388d204de714ad",
+      "pr_number": 1599,
+      "commit_timestamp": "2025-02-05T20:56:14-05:00",
+      "age_hours": 2.062777777777778,
+      "pr_url": "https://github.com/cdcepi/FluSight-forecast-hub/pull/1599",
+      "merged_at": "2025-02-06T01:56:15Z",
+      "sha256": "2214a97ab394f3d11d1644ac1faab32704c9c39a7430ca69a62df3dd2181040a",
+      "source_url": "https://raw.githubusercontent.com/cdcepi/FluSight-forecast-hub/bc1b5425b67ce79f2faed1d7c8388d204de714ad/target-data/target-hospital-admissions.csv"
+    },
+    {
+      "reference_date": "2025-02-15",
+      "cutoff": "2025-02-12T23:00:00-05:00",
+      "candidate_commit": "999ab30b58e413f3b1e910f7942cdd2d72be6c66",
+      "pr_number": 1658,
+      "commit_timestamp": "2025-02-12T21:58:38-05:00",
+      "age_hours": 1.0227777777777778,
+      "pr_url": "https://github.com/cdcepi/FluSight-forecast-hub/pull/1658",
+      "merged_at": "2025-02-13T02:58:39Z",
+      "sha256": "b7c7d55d9e9c8139453aa2cbfcd939c2fed37e61470d0c9cdb5571b3c7250a3d",
+      "source_url": "https://raw.githubusercontent.com/cdcepi/FluSight-forecast-hub/999ab30b58e413f3b1e910f7942cdd2d72be6c66/target-data/target-hospital-admissions.csv"
+    },
+    {
+      "reference_date": "2025-02-22",
+      "cutoff": "2025-02-19T23:00:00-05:00",
+      "candidate_commit": "4e8607089a9cfdf458e0a7036d726030e314eb73",
+      "pr_number": 1692,
+      "commit_timestamp": "2025-02-19T19:38:21-05:00",
+      "age_hours": 3.3608333333333333,
+      "pr_url": "https://github.com/cdcepi/FluSight-forecast-hub/pull/1692",
+      "merged_at": "2025-02-20T00:38:22Z",
+      "sha256": "d66d1a6d766cc4f6a0fca21a9f1666bf94162797892d6df50d2c7f84d82c2ab3",
+      "source_url": "https://raw.githubusercontent.com/cdcepi/FluSight-forecast-hub/4e8607089a9cfdf458e0a7036d726030e314eb73/target-data/target-hospital-admissions.csv"
+    },
+    {
+      "reference_date": "2025-03-01",
+      "cutoff": "2025-02-26T23:00:00-05:00",
+      "candidate_commit": "7708e9c230842919d99fcbd6b5a4f879e55506de",
+      "pr_number": 1718,
+      "commit_timestamp": "2025-02-26T19:04:07-05:00",
+      "age_hours": 3.931388888888889,
+      "pr_url": "https://github.com/cdcepi/FluSight-forecast-hub/pull/1718",
+      "merged_at": "2025-02-27T00:04:07Z",
+      "sha256": "fe65aad69865e25772c9ecd3047d17379fe60e38b8726ab3206bc5076cb598f0",
+      "source_url": "https://raw.githubusercontent.com/cdcepi/FluSight-forecast-hub/7708e9c230842919d99fcbd6b5a4f879e55506de/target-data/target-hospital-admissions.csv"
+    },
+    {
+      "reference_date": "2025-03-08",
+      "cutoff": "2025-03-05T23:00:00-05:00",
+      "candidate_commit": "1ccd4fb3c1dc1441346bd6e8b2d6b4bdfa9063cf",
+      "pr_number": 1758,
+      "commit_timestamp": "2025-03-05T15:29:39-05:00",
+      "age_hours": 7.505833333333333,
+      "pr_url": "https://github.com/cdcepi/FluSight-forecast-hub/pull/1758",
+      "merged_at": "2025-03-05T20:29:39Z",
+      "sha256": "f76c9ce1208c0a948ff445770c242b93bd90c6286594c69b2668489ad4c101cf",
+      "source_url": "https://raw.githubusercontent.com/cdcepi/FluSight-forecast-hub/1ccd4fb3c1dc1441346bd6e8b2d6b4bdfa9063cf/target-data/target-hospital-admissions.csv"
+    },
+    {
+      "reference_date": "2025-03-15",
+      "cutoff": "2025-03-12T23:00:00-04:00",
+      "candidate_commit": "3d1f23115c1d542caf2470baf43abc40dc2c57be",
+      "pr_number": 1813,
+      "commit_timestamp": "2025-03-12T21:30:42-04:00",
+      "age_hours": 1.4883333333333333,
+      "pr_url": "https://github.com/cdcepi/FluSight-forecast-hub/pull/1813",
+      "merged_at": "2025-03-13T01:30:42Z",
+      "sha256": "09d00536163e5ffe3b0aee72b5ad46a770fb18115df9a1dc112537b65e280815",
+      "source_url": "https://raw.githubusercontent.com/cdcepi/FluSight-forecast-hub/3d1f23115c1d542caf2470baf43abc40dc2c57be/target-data/target-hospital-admissions.csv"
+    },
+    {
+      "reference_date": "2025-03-22",
+      "cutoff": "2025-03-19T23:00:00-04:00",
+      "candidate_commit": "904ceac77b14bf814cc2cbc8910789f2a97fb34f",
+      "pr_number": 1844,
+      "commit_timestamp": "2025-03-19T16:27:16-04:00",
+      "age_hours": 6.545555555555556,
+      "pr_url": "https://github.com/cdcepi/FluSight-forecast-hub/pull/1844",
+      "merged_at": "2025-03-19T20:27:16Z",
+      "sha256": "573ada0d0d2b978c2b5970a5c276430e3233617185dfb03b9916ca721e7b43a0",
+      "source_url": "https://raw.githubusercontent.com/cdcepi/FluSight-forecast-hub/904ceac77b14bf814cc2cbc8910789f2a97fb34f/target-data/target-hospital-admissions.csv"
+    },
+    {
+      "reference_date": "2025-03-29",
+      "cutoff": "2025-03-26T23:00:00-04:00",
+      "candidate_commit": "ee564d084781266d159c07075457d5c9b966572e",
+      "pr_number": 1901,
+      "commit_timestamp": "2025-03-26T21:40:51-04:00",
+      "age_hours": 1.3191666666666666,
+      "pr_url": "https://github.com/cdcepi/FluSight-forecast-hub/pull/1901",
+      "merged_at": "2025-03-27T01:40:51Z",
+      "sha256": "266ff5c7019d50e4cc03fa119a374020cc0fb8b1415ee750f217de598c50e9b6",
+      "source_url": "https://raw.githubusercontent.com/cdcepi/FluSight-forecast-hub/ee564d084781266d159c07075457d5c9b966572e/target-data/target-hospital-admissions.csv"
+    },
+    {
+      "reference_date": "2025-04-05",
+      "cutoff": "2025-04-02T23:00:00-04:00",
+      "candidate_commit": "5f5a504205633515836d4329058a0ddd0b0668cd",
+      "pr_number": 1959,
+      "commit_timestamp": "2025-04-02T22:44:32-04:00",
+      "age_hours": 0.2577777777777778,
+      "pr_url": "https://github.com/cdcepi/FluSight-forecast-hub/pull/1959",
+      "merged_at": "2025-04-03T02:44:32Z",
+      "sha256": "f7ad0d02180930c5dc94c6b101653985c0ebbed4880edf7dae55b440928c729c",
+      "source_url": "https://raw.githubusercontent.com/cdcepi/FluSight-forecast-hub/5f5a504205633515836d4329058a0ddd0b0668cd/target-data/target-hospital-admissions.csv"
+    },
+    {
+      "reference_date": "2025-04-12",
+      "cutoff": "2025-04-09T23:00:00-04:00",
+      "candidate_commit": "151256001bb2af6889afdc4513c34d2afe0f6ffb",
+      "pr_number": 1994,
+      "commit_timestamp": "2025-04-09T21:53:13-04:00",
+      "age_hours": 1.1130555555555555,
+      "pr_url": "https://github.com/cdcepi/FluSight-forecast-hub/pull/1994",
+      "merged_at": "2025-04-10T01:53:13Z",
+      "sha256": "10763d3789ee86ea07c73fd6b8fe320762c6d6d1351b9ae0d122f94d00f88a6c",
+      "source_url": "https://raw.githubusercontent.com/cdcepi/FluSight-forecast-hub/151256001bb2af6889afdc4513c34d2afe0f6ffb/target-data/target-hospital-admissions.csv"
+    },
+    {
+      "reference_date": "2025-04-19",
+      "cutoff": "2025-04-16T23:00:00-04:00",
+      "candidate_commit": "07bf61015f4e6474bbe11e4c5b1b224cc27b9153",
+      "pr_number": 2033,
+      "commit_timestamp": "2025-04-16T21:35:39-04:00",
+      "age_hours": 1.4058333333333333,
+      "pr_url": "https://github.com/cdcepi/FluSight-forecast-hub/pull/2033",
+      "merged_at": "2025-04-17T01:35:39Z",
+      "sha256": "fe54a07f47f6bd62f529c4d003199b72c21724de44211a3acd1d7e61313dad58",
+      "source_url": "https://raw.githubusercontent.com/cdcepi/FluSight-forecast-hub/07bf61015f4e6474bbe11e4c5b1b224cc27b9153/target-data/target-hospital-admissions.csv"
+    },
+    {
+      "reference_date": "2025-04-26",
+      "cutoff": "2025-04-23T23:00:00-04:00",
+      "candidate_commit": "a3d2335b9f2622b0da54f75b86109c91bd4bef62",
+      "pr_number": 2077,
+      "commit_timestamp": "2025-04-23T22:30:57-04:00",
+      "age_hours": 0.4841666666666667,
+      "pr_url": "https://github.com/cdcepi/FluSight-forecast-hub/pull/2077",
+      "merged_at": "2025-04-24T02:30:57Z",
+      "sha256": "271633f040ecec1e2d71c03840d8a3870c7aba725de66b477445c32b8d924fec",
+      "source_url": "https://raw.githubusercontent.com/cdcepi/FluSight-forecast-hub/a3d2335b9f2622b0da54f75b86109c91bd4bef62/target-data/target-hospital-admissions.csv"
+    },
+    {
+      "reference_date": "2025-05-03",
+      "cutoff": "2025-04-30T23:00:00-04:00",
+      "candidate_commit": "b51d4709b2b24ba8e57c69378408328a53b202b9",
+      "pr_number": 2101,
+      "commit_timestamp": "2025-04-30T16:09:42-04:00",
+      "age_hours": 6.838333333333333,
+      "pr_url": "https://github.com/cdcepi/FluSight-forecast-hub/pull/2101",
+      "merged_at": "2025-04-30T20:09:42Z",
+      "sha256": "b6ff20571b3013df469ab99e7e1b28ae9df7858c288b24fe2de7ad3763fec137",
+      "source_url": "https://raw.githubusercontent.com/cdcepi/FluSight-forecast-hub/b51d4709b2b24ba8e57c69378408328a53b202b9/target-data/target-hospital-admissions.csv"
+    },
+    {
+      "reference_date": "2025-05-10",
+      "cutoff": "2025-05-07T23:00:00-04:00",
+      "candidate_commit": "3e58a4dd40496e56bbc5740ae69df4562f743cde",
+      "pr_number": 2132,
+      "commit_timestamp": "2025-05-07T20:56:25-04:00",
+      "age_hours": 2.0597222222222222,
+      "pr_url": "https://github.com/cdcepi/FluSight-forecast-hub/pull/2132",
+      "merged_at": "2025-05-08T00:56:25Z",
+      "sha256": "1dfb32a7f5749eafe7b951304a458d8c365c7128a066088d2ed76782797606f0",
+      "source_url": "https://raw.githubusercontent.com/cdcepi/FluSight-forecast-hub/3e58a4dd40496e56bbc5740ae69df4562f743cde/target-data/target-hospital-admissions.csv"
+    },
+    {
+      "reference_date": "2025-05-17",
+      "cutoff": "2025-05-14T23:00:00-04:00",
+      "candidate_commit": "2008f1dc8522f71f0c51fe4c9838c376fd36cf1e",
+      "pr_number": 2183,
+      "commit_timestamp": "2025-05-14T21:06:05-04:00",
+      "age_hours": 1.898611111111111,
+      "pr_url": "https://github.com/cdcepi/FluSight-forecast-hub/pull/2183",
+      "merged_at": "2025-05-15T01:06:05Z",
+      "sha256": "293f87d26ad1d0e4d21cbb0a530aa7eba319fda83eb39b4894d0832f29f23d18",
+      "source_url": "https://raw.githubusercontent.com/cdcepi/FluSight-forecast-hub/2008f1dc8522f71f0c51fe4c9838c376fd36cf1e/target-data/target-hospital-admissions.csv"
+    },
+    {
+      "reference_date": "2025-05-24",
+      "cutoff": "2025-05-21T23:00:00-04:00",
+      "candidate_commit": "6f2555a6b3fee67947a0e5b287be9d88316e6f77",
+      "pr_number": 2223,
+      "commit_timestamp": "2025-05-21T21:11:34-04:00",
+      "age_hours": 1.8072222222222223,
+      "pr_url": "https://github.com/cdcepi/FluSight-forecast-hub/pull/2223",
+      "merged_at": "2025-05-22T01:11:34Z",
+      "sha256": "3b8083de053537ca5c6f77bfdc549196e1e00c82b326205b974a1b39f84a8c28",
+      "source_url": "https://raw.githubusercontent.com/cdcepi/FluSight-forecast-hub/6f2555a6b3fee67947a0e5b287be9d88316e6f77/target-data/target-hospital-admissions.csv"
+    },
+    {
+      "reference_date": "2025-05-31",
+      "cutoff": "2025-05-28T23:00:00-04:00",
+      "candidate_commit": "4e0fa1197a58a480917188865c30707d290053c9",
+      "pr_number": 2259,
+      "commit_timestamp": "2025-05-28T21:50:16-04:00",
+      "age_hours": 1.1622222222222223,
+      "pr_url": "https://github.com/cdcepi/FluSight-forecast-hub/pull/2259",
+      "merged_at": "2025-05-29T01:50:16Z",
+      "sha256": "9c5ac24ec32502a2b4c3ede09aa876b7c8ddfa2bb0a3956d04fbc338b0ee4413",
+      "source_url": "https://raw.githubusercontent.com/cdcepi/FluSight-forecast-hub/4e0fa1197a58a480917188865c30707d290053c9/target-data/target-hospital-admissions.csv"
+    }
+  ],
+  "windows": [
+    {
+      "reference_date": "2025-02-01",
+      "location": "32",
+      "delay": 0,
+      "observed_weeks": 12,
+      "latest_input": "2025-01-25",
+      "source_reference": "2025-02-01"
+    },
+    {
+      "reference_date": "2025-02-01",
+      "location": "32",
+      "delay": 1,
+      "observed_weeks": 10,
+      "latest_input": "2025-01-11",
+      "source_reference": "2025-01-25"
+    },
+    {
+      "reference_date": "2025-02-01",
+      "location": "32",
+      "delay": 2,
+      "observed_weeks": 10,
+      "latest_input": "2025-01-11",
+      "source_reference": "2025-01-18"
+    },
+    {
+      "reference_date": "2025-02-01",
+      "location": "32",
+      "delay": 3,
+      "observed_weeks": 9,
+      "latest_input": "2025-01-04",
+      "source_reference": "2025-01-11"
+    },
+    {
+      "reference_date": "2025-02-08",
+      "location": "32",
+      "delay": 0,
+      "observed_weeks": 12,
+      "latest_input": "2025-02-01",
+      "source_reference": "2025-02-08"
+    },
+    {
+      "reference_date": "2025-02-08",
+      "location": "32",
+      "delay": 1,
+      "observed_weeks": 11,
+      "latest_input": "2025-01-25",
+      "source_reference": "2025-02-01"
+    },
+    {
+      "reference_date": "2025-02-08",
+      "location": "32",
+      "delay": 2,
+      "observed_weeks": 9,
+      "latest_input": "2025-01-11",
+      "source_reference": "2025-01-25"
+    },
+    {
+      "reference_date": "2025-02-08",
+      "location": "32",
+      "delay": 3,
+      "observed_weeks": 9,
+      "latest_input": "2025-01-11",
+      "source_reference": "2025-01-18"
+    },
+    {
+      "reference_date": "2025-02-15",
+      "location": "32",
+      "delay": 0,
+      "observed_weeks": 12,
+      "latest_input": "2025-02-08",
+      "source_reference": "2025-02-15"
+    },
+    {
+      "reference_date": "2025-02-15",
+      "location": "32",
+      "delay": 1,
+      "observed_weeks": 11,
+      "latest_input": "2025-02-01",
+      "source_reference": "2025-02-08"
+    },
+    {
+      "reference_date": "2025-02-15",
+      "location": "32",
+      "delay": 2,
+      "observed_weeks": 10,
+      "latest_input": "2025-01-25",
+      "source_reference": "2025-02-01"
+    },
+    {
+      "reference_date": "2025-02-15",
+      "location": "32",
+      "delay": 3,
+      "observed_weeks": 8,
+      "latest_input": "2025-01-11",
+      "source_reference": "2025-01-25"
+    },
+    {
+      "reference_date": "2025-02-22",
+      "location": "32",
+      "delay": 0,
+      "observed_weeks": 12,
+      "latest_input": "2025-02-15",
+      "source_reference": "2025-02-22"
+    },
+    {
+      "reference_date": "2025-02-22",
+      "location": "32",
+      "delay": 1,
+      "observed_weeks": 11,
+      "latest_input": "2025-02-08",
+      "source_reference": "2025-02-15"
+    },
+    {
+      "reference_date": "2025-02-22",
+      "location": "32",
+      "delay": 2,
+      "observed_weeks": 10,
+      "latest_input": "2025-02-01",
+      "source_reference": "2025-02-08"
+    },
+    {
+      "reference_date": "2025-02-22",
+      "location": "32",
+      "delay": 3,
+      "observed_weeks": 9,
+      "latest_input": "2025-01-25",
+      "source_reference": "2025-02-01"
+    },
+    {
+      "reference_date": "2025-03-01",
+      "location": "32",
+      "delay": 0,
+      "observed_weeks": 12,
+      "latest_input": "2025-02-22",
+      "source_reference": "2025-03-01"
+    },
+    {
+      "reference_date": "2025-03-01",
+      "location": "32",
+      "delay": 1,
+      "observed_weeks": 11,
+      "latest_input": "2025-02-15",
+      "source_reference": "2025-02-22"
+    },
+    {
+      "reference_date": "2025-03-01",
+      "location": "32",
+      "delay": 2,
+      "observed_weeks": 10,
+      "latest_input": "2025-02-08",
+      "source_reference": "2025-02-15"
+    },
+    {
+      "reference_date": "2025-03-01",
+      "location": "32",
+      "delay": 3,
+      "observed_weeks": 9,
+      "latest_input": "2025-02-01",
+      "source_reference": "2025-02-08"
+    },
+    {
+      "reference_date": "2025-03-08",
+      "location": "32",
+      "delay": 0,
+      "observed_weeks": 12,
+      "latest_input": "2025-03-01",
+      "source_reference": "2025-03-08"
+    },
+    {
+      "reference_date": "2025-03-08",
+      "location": "32",
+      "delay": 1,
+      "observed_weeks": 11,
+      "latest_input": "2025-02-22",
+      "source_reference": "2025-03-01"
+    },
+    {
+      "reference_date": "2025-03-08",
+      "location": "32",
+      "delay": 2,
+      "observed_weeks": 10,
+      "latest_input": "2025-02-15",
+      "source_reference": "2025-02-22"
+    },
+    {
+      "reference_date": "2025-03-08",
+      "location": "32",
+      "delay": 3,
+      "observed_weeks": 9,
+      "latest_input": "2025-02-08",
+      "source_reference": "2025-02-15"
+    },
+    {
+      "reference_date": "2025-03-15",
+      "location": "32",
+      "delay": 0,
+      "observed_weeks": 12,
+      "latest_input": "2025-03-08",
+      "source_reference": "2025-03-15"
+    },
+    {
+      "reference_date": "2025-03-15",
+      "location": "32",
+      "delay": 1,
+      "observed_weeks": 11,
+      "latest_input": "2025-03-01",
+      "source_reference": "2025-03-08"
+    },
+    {
+      "reference_date": "2025-03-15",
+      "location": "32",
+      "delay": 2,
+      "observed_weeks": 10,
+      "latest_input": "2025-02-22",
+      "source_reference": "2025-03-01"
+    },
+    {
+      "reference_date": "2025-03-15",
+      "location": "32",
+      "delay": 3,
+      "observed_weeks": 9,
+      "latest_input": "2025-02-15",
+      "source_reference": "2025-02-22"
+    },
+    {
+      "reference_date": "2025-03-22",
+      "location": "32",
+      "delay": 0,
+      "observed_weeks": 12,
+      "latest_input": "2025-03-15",
+      "source_reference": "2025-03-22"
+    },
+    {
+      "reference_date": "2025-03-22",
+      "location": "32",
+      "delay": 1,
+      "observed_weeks": 11,
+      "latest_input": "2025-03-08",
+      "source_reference": "2025-03-15"
+    },
+    {
+      "reference_date": "2025-03-22",
+      "location": "32",
+      "delay": 2,
+      "observed_weeks": 10,
+      "latest_input": "2025-03-01",
+      "source_reference": "2025-03-08"
+    },
+    {
+      "reference_date": "2025-03-22",
+      "location": "32",
+      "delay": 3,
+      "observed_weeks": 9,
+      "latest_input": "2025-02-22",
+      "source_reference": "2025-03-01"
+    },
+    {
+      "reference_date": "2025-03-29",
+      "location": "32",
+      "delay": 0,
+      "observed_weeks": 12,
+      "latest_input": "2025-03-22",
+      "source_reference": "2025-03-29"
+    },
+    {
+      "reference_date": "2025-03-29",
+      "location": "32",
+      "delay": 1,
+      "observed_weeks": 11,
+      "latest_input": "2025-03-15",
+      "source_reference": "2025-03-22"
+    },
+    {
+      "reference_date": "2025-03-29",
+      "location": "32",
+      "delay": 2,
+      "observed_weeks": 10,
+      "latest_input": "2025-03-08",
+      "source_reference": "2025-03-15"
+    },
+    {
+      "reference_date": "2025-03-29",
+      "location": "32",
+      "delay": 3,
+      "observed_weeks": 9,
+      "latest_input": "2025-03-01",
+      "source_reference": "2025-03-08"
+    },
+    {
+      "reference_date": "2025-04-05",
+      "location": "32",
+      "delay": 0,
+      "observed_weeks": 12,
+      "latest_input": "2025-03-29",
+      "source_reference": "2025-04-05"
+    },
+    {
+      "reference_date": "2025-04-05",
+      "location": "32",
+      "delay": 1,
+      "observed_weeks": 11,
+      "latest_input": "2025-03-22",
+      "source_reference": "2025-03-29"
+    },
+    {
+      "reference_date": "2025-04-05",
+      "location": "32",
+      "delay": 2,
+      "observed_weeks": 10,
+      "latest_input": "2025-03-15",
+      "source_reference": "2025-03-22"
+    },
+    {
+      "reference_date": "2025-04-05",
+      "location": "32",
+      "delay": 3,
+      "observed_weeks": 9,
+      "latest_input": "2025-03-08",
+      "source_reference": "2025-03-15"
+    },
+    {
+      "reference_date": "2025-04-12",
+      "location": "32",
+      "delay": 0,
+      "observed_weeks": 12,
+      "latest_input": "2025-04-05",
+      "source_reference": "2025-04-12"
+    },
+    {
+      "reference_date": "2025-04-12",
+      "location": "32",
+      "delay": 1,
+      "observed_weeks": 11,
+      "latest_input": "2025-03-29",
+      "source_reference": "2025-04-05"
+    },
+    {
+      "reference_date": "2025-04-12",
+      "location": "32",
+      "delay": 2,
+      "observed_weeks": 10,
+      "latest_input": "2025-03-22",
+      "source_reference": "2025-03-29"
+    },
+    {
+      "reference_date": "2025-04-12",
+      "location": "32",
+      "delay": 3,
+      "observed_weeks": 9,
+      "latest_input": "2025-03-15",
+      "source_reference": "2025-03-22"
+    },
+    {
+      "reference_date": "2025-04-19",
+      "location": "32",
+      "delay": 0,
+      "observed_weeks": 12,
+      "latest_input": "2025-04-12",
+      "source_reference": "2025-04-19"
+    },
+    {
+      "reference_date": "2025-04-19",
+      "location": "32",
+      "delay": 1,
+      "observed_weeks": 11,
+      "latest_input": "2025-04-05",
+      "source_reference": "2025-04-12"
+    },
+    {
+      "reference_date": "2025-04-19",
+      "location": "32",
+      "delay": 2,
+      "observed_weeks": 10,
+      "latest_input": "2025-03-29",
+      "source_reference": "2025-04-05"
+    },
+    {
+      "reference_date": "2025-04-19",
+      "location": "32",
+      "delay": 3,
+      "observed_weeks": 9,
+      "latest_input": "2025-03-22",
+      "source_reference": "2025-03-29"
+    },
+    {
+      "reference_date": "2025-04-26",
+      "location": "32",
+      "delay": 0,
+      "observed_weeks": 12,
+      "latest_input": "2025-04-19",
+      "source_reference": "2025-04-26"
+    },
+    {
+      "reference_date": "2025-04-26",
+      "location": "32",
+      "delay": 1,
+      "observed_weeks": 11,
+      "latest_input": "2025-04-12",
+      "source_reference": "2025-04-19"
+    },
+    {
+      "reference_date": "2025-04-26",
+      "location": "32",
+      "delay": 2,
+      "observed_weeks": 10,
+      "latest_input": "2025-04-05",
+      "source_reference": "2025-04-12"
+    },
+    {
+      "reference_date": "2025-04-26",
+      "location": "32",
+      "delay": 3,
+      "observed_weeks": 9,
+      "latest_input": "2025-03-29",
+      "source_reference": "2025-04-05"
+    },
+    {
+      "reference_date": "2025-05-03",
+      "location": "32",
+      "delay": 0,
+      "observed_weeks": 12,
+      "latest_input": "2025-04-26",
+      "source_reference": "2025-05-03"
+    },
+    {
+      "reference_date": "2025-05-03",
+      "location": "32",
+      "delay": 1,
+      "observed_weeks": 11,
+      "latest_input": "2025-04-19",
+      "source_reference": "2025-04-26"
+    },
+    {
+      "reference_date": "2025-05-03",
+      "location": "32",
+      "delay": 2,
+      "observed_weeks": 10,
+      "latest_input": "2025-04-12",
+      "source_reference": "2025-04-19"
+    },
+    {
+      "reference_date": "2025-05-03",
+      "location": "32",
+      "delay": 3,
+      "observed_weeks": 9,
+      "latest_input": "2025-04-05",
+      "source_reference": "2025-04-12"
+    },
+    {
+      "reference_date": "2025-05-10",
+      "location": "32",
+      "delay": 0,
+      "observed_weeks": 12,
+      "latest_input": "2025-05-03",
+      "source_reference": "2025-05-10"
+    },
+    {
+      "reference_date": "2025-05-10",
+      "location": "32",
+      "delay": 1,
+      "observed_weeks": 11,
+      "latest_input": "2025-04-26",
+      "source_reference": "2025-05-03"
+    },
+    {
+      "reference_date": "2025-05-10",
+      "location": "32",
+      "delay": 2,
+      "observed_weeks": 10,
+      "latest_input": "2025-04-19",
+      "source_reference": "2025-04-26"
+    },
+    {
+      "reference_date": "2025-05-10",
+      "location": "32",
+      "delay": 3,
+      "observed_weeks": 9,
+      "latest_input": "2025-04-12",
+      "source_reference": "2025-04-19"
+    },
+    {
+      "reference_date": "2025-05-17",
+      "location": "32",
+      "delay": 0,
+      "observed_weeks": 12,
+      "latest_input": "2025-05-10",
+      "source_reference": "2025-05-17"
+    },
+    {
+      "reference_date": "2025-05-17",
+      "location": "32",
+      "delay": 1,
+      "observed_weeks": 11,
+      "latest_input": "2025-05-03",
+      "source_reference": "2025-05-10"
+    },
+    {
+      "reference_date": "2025-05-17",
+      "location": "32",
+      "delay": 2,
+      "observed_weeks": 10,
+      "latest_input": "2025-04-26",
+      "source_reference": "2025-05-03"
+    },
+    {
+      "reference_date": "2025-05-17",
+      "location": "32",
+      "delay": 3,
+      "observed_weeks": 9,
+      "latest_input": "2025-04-19",
+      "source_reference": "2025-04-26"
+    },
+    {
+      "reference_date": "2025-05-24",
+      "location": "32",
+      "delay": 0,
+      "observed_weeks": 12,
+      "latest_input": "2025-05-17",
+      "source_reference": "2025-05-24"
+    },
+    {
+      "reference_date": "2025-05-24",
+      "location": "32",
+      "delay": 1,
+      "observed_weeks": 11,
+      "latest_input": "2025-05-10",
+      "source_reference": "2025-05-17"
+    },
+    {
+      "reference_date": "2025-05-24",
+      "location": "32",
+      "delay": 2,
+      "observed_weeks": 10,
+      "latest_input": "2025-05-03",
+      "source_reference": "2025-05-10"
+    },
+    {
+      "reference_date": "2025-05-24",
+      "location": "32",
+      "delay": 3,
+      "observed_weeks": 9,
+      "latest_input": "2025-04-26",
+      "source_reference": "2025-05-03"
+    },
+    {
+      "reference_date": "2025-05-31",
+      "location": "32",
+      "delay": 0,
+      "observed_weeks": 12,
+      "latest_input": "2025-05-24",
+      "source_reference": "2025-05-31"
+    },
+    {
+      "reference_date": "2025-05-31",
+      "location": "32",
+      "delay": 1,
+      "observed_weeks": 11,
+      "latest_input": "2025-05-17",
+      "source_reference": "2025-05-24"
+    },
+    {
+      "reference_date": "2025-05-31",
+      "location": "32",
+      "delay": 2,
+      "observed_weeks": 10,
+      "latest_input": "2025-05-10",
+      "source_reference": "2025-05-17"
+    },
+    {
+      "reference_date": "2025-05-31",
+      "location": "32",
+      "delay": 3,
+      "observed_weeks": 9,
+      "latest_input": "2025-05-03",
+      "source_reference": "2025-05-10"
+    }
+  ],
+  "population": {
+    "04": 7341018,
+    "06": 38886551,
+    "12": 22183852,
+    "32": 3165539,
+    "36": 19657190,
+    "48": 29914599,
+    "49": 3376238
+  },
+  "population_url": "https://raw.githubusercontent.com/cdcepi/FluSight-forecast-hub/48ed6f6bdaaca7db6dc825f4e68fd9f0445689cd/auxiliary-data/locations.csv",
+  "population_sha256": "d3540a8dc0e10198c03deac3b2ce11b78590da3009326d3ed4caaec5cf929b0d"
+}

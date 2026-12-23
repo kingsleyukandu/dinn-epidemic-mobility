@@ -1,0 +1,128 @@
+[
+  {
+    "key": "2025-02-01__32__score_blind",
+    "excluded": false,
+    "fallback_methods": []
+  },
+  {
+    "key": "2025-02-01__06__score_blind",
+    "excluded": false,
+    "fallback_methods": []
+  },
+  {
+    "key": "2025-02-01__04__score_blind",
+    "excluded": false,
+    "fallback_methods": []
+  },
+  {
+    "key": "2025-02-01__49__score_blind",
+    "excluded": false,
+    "fallback_methods": []
+  },
+  {
+    "key": "2025-02-01__48__score_blind",
+    "excluded": false,
+    "fallback_methods": []
+  },
+  {
+    "key": "2025-02-01__12__score_blind",
+    "excluded": false,
+    "fallback_methods": []
+  },
+  {
+    "key": "2025-02-01__36__score_blind",
+    "excluded": false,
+    "fallback_methods": []
+  },
+  {
+    "key": "2025-04-05__32__score_blind",
+    "excluded": false,
+    "fallback_methods": []
+  },
+  {
+    "key": "2025-04-05__06__score_blind",
+    "excluded": false,
+    "fallback_methods": []
+  },
+  {
+    "key": "2025-04-05__04__score_blind",
+    "excluded": false,
+    "fallback_methods": []
+  },
+  {
+    "key": "2025-04-05__49__score_blind",
+    "excluded": false,
+    "fallback_methods": []
+  },
+  {
+    "key": "2025-04-05__48__score_blind",
+    "excluded": false,
+    "fallback_methods": []
+  },
+  {
+    "key": "2025-04-05__12__score_blind",
+    "excluded": false,
+    "fallback_methods": []
+  },
+  {
+    "key": "2025-04-05__36__score_blind",
+    "excluded": false,
+    "fallback_methods": []
+  },
+  {
+    "key": "2025-05-31__32__score_blind",
+    "excluded": false,
+    "fallback_methods": []
+  },
+  {
+    "key": "2025-05-31__06__score_blind",
+    "excluded": false,
+    "fallback_methods": []
+  },
+  {
+    "key": "2025-05-31__04__score_blind",
+    "excluded": false,
+    "fallback_methods": []
+  },
+  {
+    "key": "2025-05-31__49__score_blind",
+    "excluded": false,
+    "fallback_methods": []
+  },
+  {
+    "key": "2025-05-31__48__score_blind",
+    "excluded": false,
+    "fallback_methods": []
+  },
+  {
+    "key": "2025-05-31__12__score_blind",
+    "excluded": false,
+    "fallback_methods": []
+  },
+  {
+    "key": "2025-05-31__36__score_blind",
+    "excluded": false,
+    "fallback_methods": []
+  },
+  {
+    "synthetic_ratio": 1.0,
+    "strict_accepted": true,
+    "neural_accepted": true,
+    "strict_relative_error": 9.48410448858488e-10,
+    "neural_relative_error": 9.188156682118428e-05
+  },
+  {
+    "synthetic_ratio": 12.284337991097251,
+    "strict_accepted": true,
+    "neural_accepted": true,
+    "strict_relative_error": 4.2848975797587405e-10,
+    "neural_relative_error": 0.0002044801046030814
+  },
+  {
+    "synthetic_ratio": 9.450080697157736,
+    "strict_accepted": true,
+    "neural_accepted": true,
+    "strict_relative_error": 3.6483755568653563e-10,
+    "neural_relative_error": 0.00018970295039133362
+  }
+]

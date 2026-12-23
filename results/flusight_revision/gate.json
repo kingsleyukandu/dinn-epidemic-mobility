@@ -1,0 +1,164 @@
+{
+  "checks": [
+    {
+      "check": "daily_weekly_0.0",
+      "passed": true,
+      "max_count_difference": 1.0238579761789879e-08
+    },
+    {
+      "check": "delay_alignment_0.0",
+      "passed": true,
+      "error": 7.41763983569399e-08
+    },
+    {
+      "check": "daily_weekly_0.07",
+      "passed": true,
+      "max_count_difference": 6.639577350142645e-07
+    },
+    {
+      "check": "delay_alignment_0.07",
+      "passed": true,
+      "error": 3.4788058655976783e-08
+    },
+    {
+      "check": "daily_weekly_-0.04",
+      "passed": true,
+      "max_count_difference": 4.4912984442646575e-10
+    },
+    {
+      "check": "delay_alignment_-0.04",
+      "passed": true,
+      "error": 6.989759882003455e-10
+    },
+    {
+      "check": "exact_forecast_strict",
+      "passed": true,
+      "error": 5.914845623832427e-10,
+      "diagnostics": {
+        "solver_terminated": true,
+        "stationarity": 4.1039863607508163e-11,
+        "valid_bounds": true,
+        "quadrature_error": 2.93829835608238e-11,
+        "bound_hits": 0,
+        "nfev": 16,
+        "solver_status": 1
+      }
+    },
+    {
+      "check": "exact_forecast_weak",
+      "passed": true,
+      "error": 5.914845623832427e-10,
+      "diagnostics": {
+        "solver_terminated": true,
+        "stationarity": 1.9381362269965623e-09,
+        "valid_bounds": true,
+        "quadrature_error": 2.93829835608238e-11,
+        "bound_hits": 0,
+        "nfev": 1,
+        "solver_status": 1
+      }
+    },
+    {
+      "check": "exact_forecast_dinn",
+      "passed": true,
+      "error": 0.002505131827732457,
+      "diagnostics": {
+        "solver_terminated": false,
+        "stationarity": 0.0030503144269409498,
+        "stability": 3.641038347002252e-06,
+        "quadrature_error": 7.528895060518124e-16,
+        "valid_bounds": true,
+        "iterations": 800,
+        "solver_status": 1,
+        "bound_hits": 1
+      }
+    },
+    {
+      "check": "reject_unfinished_neural",
+      "passed": true,
+      "diagnostics": {
+        "solver_terminated": false,
+        "stationarity": 0.7726810815797078,
+        "stability": 0.0,
+        "quadrature_error": 3.6236181858297917e-16,
+        "valid_bounds": true,
+        "iterations": 2,
+        "solver_status": 1,
+        "bound_hits": 1
+      }
+    },
+    {
+      "check": "reject_unfinished_ode",
+      "passed": true,
+      "diagnostics": {
+        "solver_terminated": false,
+        "stationarity": 2.7508071666673644,
+        "valid_bounds": true,
+        "quadrature_error": 3.814288812523739e-12,
+        "bound_hits": 0,
+        "nfev": 1,
+        "solver_status": 0
+      }
+    },
+    {
+      "check": "prepeak_poisson_finite_or_flagged",
+      "passed": true,
+      "accepted": true
+    },
+    {
+      "check": "prepeak_gap_finite_or_flagged",
+      "passed": true,
+      "accepted": true
+    },
+    {
+      "check": "prepeak_reporting_ramp_finite_or_flagged",
+      "passed": true,
+      "accepted": true
+    },
+    {
+      "check": "prepeak_two_wave_finite_or_flagged",
+      "passed": true,
+      "accepted": true
+    },
+    {
+      "check": "waning_poisson_finite_or_flagged",
+      "passed": true,
+      "accepted": true
+    },
+    {
+      "check": "waning_gap_finite_or_flagged",
+      "passed": true,
+      "accepted": true
+    },
+    {
+      "check": "waning_reporting_ramp_finite_or_flagged",
+      "passed": true,
+      "accepted": true
+    },
+    {
+      "check": "waning_two_wave_finite_or_flagged",
+      "passed": true,
+      "accepted": true
+    }
+  ],
+  "hashes": {
+    "tests/check_flusight_revision.py": "5ffdb525ecc6b9d73507d9e8d25c83671059dd8ea3803b2b0308fef1a8dadd4d",
+    "src/flusight_revision.py": "9686aef0c1e3874a875b1e11e7397444bb208c7016e21cedfe34886caf099662",
+    "data/flusight_pilot/inputs.csv": "138fdf5e36306de51203fb8e63ee398f2140df2662d5eb0195c970e059c6d8ed",
+    "data/flusight_pilot/input_manifest.json": "f1320b6f826a3c0ece3d14ddfe9999b369e698c959d93e26ff2bac99418d50eb"
+  },
+  "settings": {
+    "gamma": 0.25,
+    "phi": 4.0,
+    "sigma": 0.2,
+    "prior_width": 2.302585092994046,
+    "steps": 24,
+    "ode_max_nfev": 250,
+    "neural_maxiter": 700,
+    "neural_refine": 100,
+    "ode_stationarity": 0.01,
+    "neural_stationarity": 0.015,
+    "neural_stability": 0.001,
+    "quadrature_tolerance": 0.005
+  }
+}

@@ -1,0 +1,79 @@
+[
+  {
+    "reference_date": "2023-11-04",
+    "source_url": "https://raw.githubusercontent.com/cdcepi/FluSight-forecast-hub/48ed6f6bdaaca7db6dc825f4e68fd9f0445689cd/model-output/FluSight-baseline/2023-11-04-FluSight-baseline.csv",
+    "sha256": "062c91e2483ed89f578efbbd17a66019936abcad703c377552cca8aba60bee04",
+    "baseline_medians": [
+      8.0,
+      8.0,
+      8.0
+    ],
+    "latest_count": 8.0
+  },
+  {
+    "reference_date": "2023-11-25",
+    "source_url": "https://raw.githubusercontent.com/cdcepi/FluSight-forecast-hub/eafb8bc7a72bd5c1f449c03329271c1f68f45987/model-output/FluSight-baseline/2023-11-25-FluSight-baseline.csv",
+    "sha256": "5884f1a6f2b39af133de9691a3629b3a9eb709d48f22a874f0bcc3198e132647",
+    "baseline_medians": [
+      30.0,
+      30.0,
+      30.0
+    ],
+    "latest_count": 30.0
+  },
+  {
+    "reference_date": "2023-12-23",
+    "source_url": "https://raw.githubusercontent.com/cdcepi/FluSight-forecast-hub/089384f82d79e6d114c187d28122c25c66f4ac6d/model-output/FluSight-baseline/2023-12-23-FluSight-baseline.csv",
+    "sha256": "bf91bc9870c5111a7b4aef700e48fe3d8c529de04b2fea1878aea7fdc219f7aa",
+    "baseline_medians": [
+      123.0,
+      123.0,
+      123.0
+    ],
+    "latest_count": 123.0
+  },
+  {
+    "reference_date": "2024-01-20",
+    "source_url": "https://raw.githubusercontent.com/cdcepi/FluSight-forecast-hub/3e4861d48be593953d784b78b79170d9f4445163/model-output/FluSight-baseline/2024-01-20-FluSight-baseline.csv",
+    "sha256": "ba92db6b45070842994ae49fc291d6caeb769dcb387817f70b6076e89ff985ff",
+    "baseline_medians": [
+      152.0,
+      152.0,
+      152.0
+    ],
+    "latest_count": 152.0
+  },
+  {
+    "reference_date": "2024-02-17",
+    "source_url": "https://raw.githubusercontent.com/cdcepi/FluSight-forecast-hub/main/model-output/FluSight-baseline/2024-02-17-FluSight-baseline.csv",
+    "sha256": "a6c71e2fd4a751fa6a79289991702a7949fd131f210c409ae70cc3f4c3434b94",
+    "baseline_medians": [
+      34.0,
+      34.0,
+      34.0
+    ],
+    "latest_count": 34.0
+  },
+  {
+    "reference_date": "2024-03-09",
+    "source_url": "https://raw.githubusercontent.com/cdcepi/FluSight-forecast-hub/6e0e8c86fbf4eef3d33030e23046de64f3355dc1/model-output/FluSight-baseline/2024-03-09-FluSight-baseline.csv",
+    "sha256": "0f833566938a8cc56797fbc7ec04c5bf05e50b2f9e13c970b4b2219464011e12",
+    "baseline_medians": [
+      41.0,
+      41.0,
+      41.0
+    ],
+    "latest_count": 41.0
+  },
+  {
+    "reference_date": "2024-04-06",
+    "source_url": "https://raw.githubusercontent.com/cdcepi/FluSight-forecast-hub/1d68602d00577ec7678f59c968f68d4a35b12147/model-output/FluSight-baseline/2024-04-06-FluSight-baseline.csv",
+    "sha256": "c7e1414af10eff8124b196d373001216e850e1d473fca649b6f83c6825f5999d",
+    "baseline_medians": [
+      25.0,
+      25.0,
+      25.0
+    ],
+    "latest_count": 25.0
+  }
+]

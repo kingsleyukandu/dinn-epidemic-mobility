@@ -1,0 +1,108 @@
+{
+  "rounds": [
+    {
+      "reference_date": "2023-11-04",
+      "cutoff": "2023-11-01T23:00:00-04:00",
+      "pr_url": "https://github.com/cdcepi/FluSight-forecast-hub/pull/173",
+      "merged_at": "2023-11-01T22:27:37Z",
+      "commit": "48ed6f6bdaaca7db6dc825f4e68fd9f0445689cd",
+      "source_url": "https://raw.githubusercontent.com/cdcepi/FluSight-forecast-hub/48ed6f6bdaaca7db6dc825f4e68fd9f0445689cd/target-data/target-hospital-admissions.csv",
+      "source_sha256": "42f6fff884b20a0140730ebfaec6bb98ede84f766eddda191e74af5c3696df91",
+      "archive_url": "https://raw.githubusercontent.com/cdcepi/FluSight-forecast-hub/main/auxiliary-data/target-data-archive/target-hospital-admissions_2023-11-04.csv",
+      "archive_sha256": "1c3d32dcdb00112ed4f0662006e3e831369ce31c1b81b48cc8d57afed7bbe41c",
+      "window_matches_archive": true,
+      "latest_included": "2023-10-28",
+      "observed_weeks": 12
+    },
+    {
+      "reference_date": "2023-11-25",
+      "cutoff": "2023-11-22T23:00:00-05:00",
+      "pr_url": "https://github.com/cdcepi/FluSight-forecast-hub/pull/263",
+      "merged_at": "2023-11-22T17:32:06Z",
+      "commit": "eafb8bc7a72bd5c1f449c03329271c1f68f45987",
+      "source_url": "https://raw.githubusercontent.com/cdcepi/FluSight-forecast-hub/eafb8bc7a72bd5c1f449c03329271c1f68f45987/target-data/target-hospital-admissions.csv",
+      "source_sha256": "cb6421463c1a98ed0883c1e075b227231282856eae400d2d103901cd0aa4e965",
+      "archive_url": "https://raw.githubusercontent.com/cdcepi/FluSight-forecast-hub/main/auxiliary-data/target-data-archive/target-hospital-admissions_2023-11-25.csv",
+      "archive_sha256": "7b6bc62bc2dcadcea2131082dbb543c556515b1f1c97debf7909e5a9142de964",
+      "window_matches_archive": true,
+      "latest_included": "2023-11-18",
+      "observed_weeks": 12
+    },
+    {
+      "reference_date": "2023-12-23",
+      "cutoff": "2023-12-20T23:00:00-05:00",
+      "pr_url": "https://github.com/cdcepi/FluSight-forecast-hub/pull/405",
+      "merged_at": "2023-12-20T18:19:59Z",
+      "commit": "089384f82d79e6d114c187d28122c25c66f4ac6d",
+      "source_url": "https://raw.githubusercontent.com/cdcepi/FluSight-forecast-hub/089384f82d79e6d114c187d28122c25c66f4ac6d/target-data/target-hospital-admissions.csv",
+      "source_sha256": "79bfa5bec03e277203347e8e884e7c86aa7d3559d838253e43ea7b07395cce9d",
+      "archive_url": "https://raw.githubusercontent.com/cdcepi/FluSight-forecast-hub/main/auxiliary-data/target-data-archive/target-hospital-admissions_2023-12-23.csv",
+      "archive_sha256": "ab4e9f052b483867e5089af31faa48deaec2de59931f59b4c3d0e9a8c66b9224",
+      "window_matches_archive": false,
+      "latest_included": "2023-12-16",
+      "observed_weeks": 12
+    },
+    {
+      "reference_date": "2024-01-20",
+      "cutoff": "2024-01-17T23:00:00-05:00",
+      "pr_url": "https://github.com/cdcepi/FluSight-forecast-hub/pull/565",
+      "merged_at": "2024-01-18T03:52:35Z",
+      "commit": "3e4861d48be593953d784b78b79170d9f4445163",
+      "source_url": "https://raw.githubusercontent.com/cdcepi/FluSight-forecast-hub/3e4861d48be593953d784b78b79170d9f4445163/target-data/target-hospital-admissions.csv",
+      "source_sha256": "b4dc7b5ac90e2f55a6bc18c9177eb6da5ed6af2e5d1afe8e8a5c529b0f9672f7",
+      "archive_url": "https://raw.githubusercontent.com/cdcepi/FluSight-forecast-hub/main/auxiliary-data/target-data-archive/target-hospital-admissions_2024-01-20.csv",
+      "archive_sha256": "63d574debec598c9cb7401a878b74f0e50c72983bf9543d5a66a3656e057db36",
+      "window_matches_archive": false,
+      "latest_included": "2024-01-13",
+      "observed_weeks": 12
+    },
+    {
+      "reference_date": "2024-02-17",
+      "cutoff": "2024-02-14T23:00:00-05:00",
+      "pr_url": "https://github.com/cdcepi/FluSight-forecast-hub/pull/680",
+      "merged_at": "2024-02-14T23:58:38Z",
+      "commit": "a2c3d20d2d4d7d65a47905bf039c8bba677e91db",
+      "source_url": "https://raw.githubusercontent.com/cdcepi/FluSight-forecast-hub/a2c3d20d2d4d7d65a47905bf039c8bba677e91db/target-data/target-hospital-admissions.csv",
+      "source_sha256": "6b6fe2dda5e24ae98114cb327e1b4da6398736708fd3bec63e9db99d8ba26e1e",
+      "archive_url": "https://raw.githubusercontent.com/cdcepi/FluSight-forecast-hub/main/auxiliary-data/target-data-archive/target-hospital-admissions_2024-02-17.csv",
+      "archive_sha256": "b3ae9b6557511615ccb647fe21dbbd38af67b19ece0620c3d8cbd65be308e8a6",
+      "window_matches_archive": false,
+      "latest_included": "2024-02-10",
+      "observed_weeks": 12
+    },
+    {
+      "reference_date": "2024-03-09",
+      "cutoff": "2024-03-06T23:00:00-05:00",
+      "pr_url": "https://github.com/cdcepi/FluSight-forecast-hub/pull/802",
+      "merged_at": "2024-03-07T03:29:55Z",
+      "commit": "6e0e8c86fbf4eef3d33030e23046de64f3355dc1",
+      "source_url": "https://raw.githubusercontent.com/cdcepi/FluSight-forecast-hub/6e0e8c86fbf4eef3d33030e23046de64f3355dc1/target-data/target-hospital-admissions.csv",
+      "source_sha256": "51a62d269f9c9091526ac3ce928946227814a91c92eafc9d41635fa0ac38a759",
+      "archive_url": "https://raw.githubusercontent.com/cdcepi/FluSight-forecast-hub/main/auxiliary-data/target-data-archive/target-hospital-admissions_2024-03-09.csv",
+      "archive_sha256": "bfb560329d3bb121f68bb8a19e3730695a68120d57dbe33ff9ce21dbaf3390fc",
+      "window_matches_archive": false,
+      "latest_included": "2024-03-02",
+      "observed_weeks": 12
+    },
+    {
+      "reference_date": "2024-04-06",
+      "cutoff": "2024-04-03T23:00:00-04:00",
+      "pr_url": "https://github.com/cdcepi/FluSight-forecast-hub/pull/936",
+      "merged_at": "2024-04-04T02:58:32Z",
+      "commit": "1d68602d00577ec7678f59c968f68d4a35b12147",
+      "source_url": "https://raw.githubusercontent.com/cdcepi/FluSight-forecast-hub/1d68602d00577ec7678f59c968f68d4a35b12147/target-data/target-hospital-admissions.csv",
+      "source_sha256": "7cea5fed0774fdef2fc765279bdcec5d8bd9ba9fa17339f3cf29724be53b7515",
+      "archive_url": "https://raw.githubusercontent.com/cdcepi/FluSight-forecast-hub/main/auxiliary-data/target-data-archive/target-hospital-admissions_2024-04-06.csv",
+      "archive_sha256": "74267293db8ac7906e17e93ed65f3ef446347a2f9de49d83254a3d31b535e683",
+      "window_matches_archive": false,
+      "latest_included": "2024-03-30",
+      "observed_weeks": 12
+    }
+  ],
+  "exclusions": [
+    {
+      "reference_date": "2023-10-07",
+      "reason": "Before official first forecast deadline, 2023-10-11."
+    }
+  ]
+}

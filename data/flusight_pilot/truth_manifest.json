@@ -1,0 +1,6 @@
+{
+  "source_url": "https://raw.githubusercontent.com/cdcepi/FluSight-forecast-hub/main/auxiliary-data/target-data-archive/target-hospital-admissions_2024-04-27.csv",
+  "sha256": "e1fd0418067fb0b5795541282e11823b042d2fd6ae2ddc26807cb782e742e628",
+  "evaluation_code": "https://github.com/cdcepi/FluSight-manuscripts/blob/main/FluSight2023_24/flusight23_24_analytic.R",
+  "scope": "development only"
+}

@@ -1,0 +1,37 @@
+[
+  {
+    "reference_date": "2023-11-04",
+    "sha256": "42f6fff884b20a0140730ebfaec6bb98ede84f766eddda191e74af5c3696df91",
+    "verified_rows": 12
+  },
+  {
+    "reference_date": "2023-11-25",
+    "sha256": "cb6421463c1a98ed0883c1e075b227231282856eae400d2d103901cd0aa4e965",
+    "verified_rows": 12
+  },
+  {
+    "reference_date": "2023-12-23",
+    "sha256": "79bfa5bec03e277203347e8e884e7c86aa7d3559d838253e43ea7b07395cce9d",
+    "verified_rows": 12
+  },
+  {
+    "reference_date": "2024-01-20",
+    "sha256": "b4dc7b5ac90e2f55a6bc18c9177eb6da5ed6af2e5d1afe8e8a5c529b0f9672f7",
+    "verified_rows": 12
+  },
+  {
+    "reference_date": "2024-02-17",
+    "sha256": "6b6fe2dda5e24ae98114cb327e1b4da6398736708fd3bec63e9db99d8ba26e1e",
+    "verified_rows": 12
+  },
+  {
+    "reference_date": "2024-03-09",
+    "sha256": "51a62d269f9c9091526ac3ce928946227814a91c92eafc9d41635fa0ac38a759",
+    "verified_rows": 12
+  },
+  {
+    "reference_date": "2024-04-06",
+    "sha256": "7cea5fed0774fdef2fc765279bdcec5d8bd9ba9fa17339f3cf29724be53b7515",
+    "verified_rows": 12
+  }
+]

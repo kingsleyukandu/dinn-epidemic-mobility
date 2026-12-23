@@ -1,0 +1,21 @@
+{
+  "passed": true,
+  "fallback_rates": {
+    "persistence": 0.0,
+    "log_trend": 0.0,
+    "strict_ode": 0.0,
+    "weak_ode": 0.0,
+    "dinn": 0.0,
+    "mlp": 0.0
+  },
+  "frozen_source_hashes": {
+    "scripts/run_flusight_evaluation.py": "b12c20705fbadb3b12892901b7895e9fb7b565f24bb8a155c637e14539182cb5",
+    "src/flusight_geo.py": "9ed3b5d757f908db4570af22e911d602ef80f185fbefecbf3709fbcfd8fb80b9",
+    "src/flusight_geo_neural.py": "f40def70595778eb897d1ad0e595cbf01562af377af73e285ee8fb511ba9447b",
+    "src/lagged_mlp.py": "984230c1e59b469b2b0cd755efa041934e33ac8247f4417e0158ae16b7f539e2",
+    "scripts/run_flusight_revision_stable.py": "606e1b1bf47dc856a58a599df363920901eaa28a6e934f74ee2a907d2dbd2487",
+    "docs/flusight_pilot/frozen_evaluation_2026-12-23.md": "7378e4ef02915d36628a82af9370f2217042ba4f3dfb7afab9c1acf6421a5def",
+    "data/flusight_evaluation/verified_rounds.json": "54793f2a9a3f38f7ec275ee7ed63f252684017b7e2e6deabee4a37ac2a4d1860"
+  },
+  "scoring_code_sha256": "2b2ed5b641ae0bbeacd038b6b8c8c219a4d4f6a57768dda41fadc3bf6c256496"
+}

@@ -1,0 +1,15 @@
+{
+  "python": "3.12.16 (main, Dec  8 2026, 22:30:23) [Clang 23.1.3 ]",
+  "versions": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "numba": "0.68.1",
+    "llvmlite": "0.50.0",
+    "torch": "2.14.1+cpu",
+    "sklearn": "1.8.0",
+    "matplotlib": "3.10.8"
+  },
+  "base_repo_commit": "1da036669a3f719ad9639343e459d10c16a14e53",
+  "device": "CPU",
+  "local_only": true
+}

@@ -1,0 +1,11 @@
+{
+  "python": "3.12.16 (main, Dec  8 2026, 22:30:23) [Clang 23.1.3 ]",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "torch": "2.14.1+cpu",
+  "matplotlib": "3.10.8",
+  "device": "CPU",
+  "base_repo_commit": "1da036669a3f719ad9639343e459d10c16a14e53",
+  "local_only": true,
+  "holdout_evaluated": false
+}
